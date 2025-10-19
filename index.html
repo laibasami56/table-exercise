@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Table Example</title>
+</head>
+
+<body bgcolor="#f7ebf0">
+
+
+    <font color="#012f4a" face="Algerian">
+        <hr color="#013d28" size="3">
+        <h1 align="center">HTLM ASSIGNMENT</h1>
+        <hr color="#013d28" size="3">
+        <h2 align="center">Table</h2>
+        <hr color="#013d28" size="3">
+    </font>
+    <br>
+<ul>
+    <li ><a href="#Tableone"><b color="#013d28">Table One</b></a> </li>
+    <li><a href="#Tabletwo"><b  color="#013d28">Table Two</b> </a></li>
+    <li><a href="#Tablethree"> <b color="#013d28">Table Three</b></a></li>
+</ul>
+    
+<font color="#013d28"  >
+    <h1 align="center">HTML Table Tag Example</h1>
+<p align="center" >
+  The <b>table</b> tag in HTML is used to arrange data in rows and columns. <br>
+  It is a very useful tag when we need to display information like schedules, 
+  marks, or lists in a structured format. A table is created using the <br>
+  <b>table</b> tag, and inside it we use <b>tr</b> tags to define rows. 
+  Each row contains <b>th</b> or <b>td</b> tags, where <b>th</b> stands for <br>
+  table heading (displayed in bold and centered by default), and 
+  <b>td</b> stands for table data (used for normal cells). <br>
+  We can also use attributes like <b>border</b>, <b>cellpadding</b>, 
+  and <b>cellspacing</b> to improve the table’s appearance. <br>
+</p>
+
+ </font>   
+
+
+    <br><br><br>
+
+    <!-- Table 01  -->
+
+    
+    <font color="#012f4a">
+       
+        <hr color="#013d28" size="3">
+        <h2 id="Tableone" align="center">Table One</h2>
+        <hr color="#013d28" size="3">
+    </font>
+    <br><br>
+
+    <table  border="5" align="center" bgcolor="white" width="50%">
+
+        <tr>
+            <th colspan="6">Time Table</th>
+        </tr>
+
+
+        <tr>
+            <th rowspan="6">Hours</th>
+            <th>Mon</th>
+            <th>Tue</th>
+            <th>Wed</th>
+            <th>Thu</th>
+            <th>Fri</th>
+        </tr>
+        <tr>
+            <td>Science</td>
+            <td>Maths</td>
+            <td>Science</td>
+            <td>Maths</td>
+            <td>Arts</td>
+        </tr>
+        <tr>
+
+            <td>Social</td>
+            <td>History</td>
+            <td>English</td>
+            <td>Social</td>
+            <td>sports</td>
+        </tr>
+        <tr>
+            <th colspan="5">LUNCH</th>
+        </tr>
+
+        <tr>
+            <td>Science</td>
+            <td>Maths</td>
+            <td>Science</td>
+            <td>Maths</td>
+            <td rowspan="2">Project</td>
+        </tr>
+        <tr>
+
+            <td>Social</td>
+            <td>History</td>
+            <td>English</td>
+            <td>Social</td>
+
+        </tr>
+    </table>
+
+    <!-- Table 02  -->
+    <br><br> <br>
+     <font color="#012f4a">
+       
+        <hr color="#013d28" size="3">
+        <h2  id="Tabletwo" align="center">Table Two</h2>
+        <hr color="#013d28" size="3">
+    </font>
+    <br><br>
+
+    <table border="2" align="center" cellpadding="7" cellspacing="4" bgcolor="white">
+        <tr>
+            <th rowspan="2">Heading</th>
+            <th>Students</th>
+            <th colspan="3">Details</th>
+        </tr>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Departments</th>
+            <th>Roll Number</th>
+        </tr>
+        <tr>
+            <td rowspan="4"> Student List</td>
+            <td align="center">1</td>
+            <td>Victor</td>
+            <td align="center">Computer Science</td>
+            <td>12345</td>
+        </tr>
+        <tr>
+            <td align="center">2</td>
+            <td>Williams</td>
+            <td align="center" >Electornics</td>
+            <td>23456</td>
+        </tr>
+        <tr>
+            <td align="center">3</td>
+            <td>Harry</td>
+            <td align="center" >Electrical</td>
+            <td>34567</td>
+        </tr>
+        <tr>
+            <td align="center" >4</td>
+            <td>Rick</td>
+            <td align="center">Civil</td>
+            <td>45678</td>
+        </tr>
+
+    </table>
+
+    <!-- Table 03  -->
+
+    <br><br><br>
+      <font color="#012f4a">
+       
+        <hr color="#013d28" size="3">
+        <h2 align="center" id="Tablethree">Table Three</h2>
+        <hr color="#013d28" size="3">
+    </font>
+<br><br>
+    <table  bgcolor="white" border="6" align="center" cellspacing="2" cellpadding="5" width="70%" bordercolor="#fcd2e1">
+        <tr>
+            <th bgcolor="#93dbfa" colspan="6">Final Examination Schedule - Fall 2000</th>
+        </tr>
+        <tr align="center" bgcolor="yellow">
+            <th></th>
+            <th>Monday <br> Dec. 15</th>
+            <th>Tuesday <br> Dec. 16</th>
+            <th>Wednesday <br> Dec. 17</th>
+            <th>Thursday <br> Dec. 18</th>
+            <td rowspan="5" bgcolor="#fa9dc2" width="15%"> H <br>O <br>M <br>E </td>
+        </tr>
+
+
+        <tr align="center" bgcolor="#d499f2">
+            <th>8:00 a.m.</th>
+            <td>8M</td>
+            <td>9M</td>
+            <td>9/9:301</td>
+            <td>8T</td>
+        </tr>
+        <tr align="center" bgcolor="#ca82ed">
+            <th>10:00 a.m.</th>
+            <td>12/12:30T</td>
+            <td>11M</td>
+            <td>10M</td>
+            <td>11T</td>
+        </tr>
+        <tr align="center" bgcolor="#d499f2">
+            <th>1:00 p.m.</th>
+            <td>1M</td>
+            <td>1T</td>
+            <td>10T</td>
+            <td>12M</td>
+
+        </tr>
+        <tr align="center" bgcolor="#ca82ed">
+            <th>3:00 p.m.</th>
+            <td>3M</td>
+            <td>2T</td>
+            <td>2M</td>
+            <td>3/3:30T</td>
+
+        </tr>
+    </table>
+
+
+
+
+    <br><br><br>
+
+
+
+
+
+
+</body>
+
+</html>
